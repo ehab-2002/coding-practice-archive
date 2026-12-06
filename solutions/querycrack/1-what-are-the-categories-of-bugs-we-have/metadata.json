@@ -2,7 +2,7 @@
   "platform": "QueryCrack",
   "title": "1. What are the categories of bugs we have?",
   "url": "https://querycrack.com/challenges/bug_categories",
-  "difficulty": "Unknown",
+  "difficulty": "Hard",
   "language": "MySQL",
   "capture_reason": "accepted-detected",
   "capture_method": "textarea-value",

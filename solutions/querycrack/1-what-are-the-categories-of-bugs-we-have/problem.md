@@ -1,7 +1,7 @@
 # 1. What are the categories of bugs we have?
 
 - Platform: QueryCrack
-- Difficulty: Unknown
+- Difficulty: Hard
 - Language: MySQL
 - URL: https://querycrack.com/challenges/bug_categories
 
