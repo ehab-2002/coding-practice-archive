@@ -1,9 +1,9 @@
 # Combine Two Tables - LeetCode
 
 - Platform: LeetCode
-- Difficulty: Easy
-- Language: MySQL
-- URL: https://leetcode.com/problems/combine-two-tables/description/
+- Difficulty: Unknown
+- Language: MS SQL Server
+- URL: https://leetcode.com/problems/combine-two-tables/submissions/2210726532/
 
 ## Notes
 
