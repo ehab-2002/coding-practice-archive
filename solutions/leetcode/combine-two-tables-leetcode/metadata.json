@@ -1,0 +1,10 @@
+{
+  "platform": "LeetCode",
+  "title": "Combine Two Tables - LeetCode",
+  "url": "https://leetcode.com/problems/combine-two-tables/description/",
+  "difficulty": "Easy",
+  "language": "MySQL",
+  "capture_reason": "accepted-detected",
+  "captured_at": "2026-12-06T11:26:10.175Z",
+  "solution_file": "solution.sql"
+}
