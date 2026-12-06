@@ -2,7 +2,7 @@
   "platform": "HackerRank",
   "title": "Japanese Cities' Names",
   "url": "https://www.hackerrank.com/challenges/japanese-cities-name/problem?isFullScreen=true",
-  "difficulty": "Unknown",
+  "difficulty": "Easy",
   "language": "SQL",
   "capture_reason": "manual",
   "capture_method": "monaco-model",

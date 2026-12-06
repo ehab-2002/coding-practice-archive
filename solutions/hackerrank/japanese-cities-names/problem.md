@@ -1,7 +1,7 @@
 # Japanese Cities' Names
 
 - Platform: HackerRank
-- Difficulty: Unknown
+- Difficulty: Easy
 - Language: SQL
 - URL: https://www.hackerrank.com/challenges/japanese-cities-name/problem?isFullScreen=true
 
