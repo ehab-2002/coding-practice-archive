@@ -1,7 +1,7 @@
 # 8. Find the title
 
 - Platform: QueryCrack
-- Difficulty: Unknown
+- Difficulty: Hard
 - Language: MySQL
 - URL: https://querycrack.com/challenges/find_the_title
 

@@ -2,7 +2,7 @@
   "platform": "QueryCrack",
   "title": "8. Find the title",
   "url": "https://querycrack.com/challenges/find_the_title",
-  "difficulty": "Unknown",
+  "difficulty": "Hard",
   "language": "MySQL",
   "capture_reason": "accepted-detected",
   "capture_method": "textarea-value",
