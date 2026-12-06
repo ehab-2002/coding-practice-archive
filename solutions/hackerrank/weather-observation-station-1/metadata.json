@@ -1,0 +1,22 @@
+{
+  "platform": "HackerRank",
+  "title": "Weather Observation Station 1",
+  "url": "https://www.hackerrank.com/challenges/weather-observation-station-1/problem?isFullScreen=true",
+  "difficulty": "Unknown",
+  "language": "MySQL",
+  "capture_reason": "accepted-detected",
+  "capture_method": "monaco-model",
+  "captured_at": "2026-12-06T21:11:12.861Z",
+  "solution_file": "solution.sql",
+  "sha256": "dfe64167dfc58e1c03a68028a67bbaf17d091b0f7123107f124987a23b051f17",
+  "versions": [
+    {
+      "solution_file": "solution.sql",
+      "sha256": "dfe64167dfc58e1c03a68028a67bbaf17d091b0f7123107f124987a23b051f17",
+      "captured_at": "2026-12-06T21:11:12.861Z",
+      "problem_id": "weather-observation-station-1",
+      "capture_method": "monaco-model"
+    }
+  ],
+  "problem_id": "weather-observation-station-1"
+}
