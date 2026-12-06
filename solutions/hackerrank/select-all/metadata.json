@@ -2,7 +2,7 @@
   "platform": "HackerRank",
   "title": "Select All",
   "url": "https://www.hackerrank.com/challenges/select-all-sql/problem?isFullScreen=true",
-  "difficulty": "Unknown",
+  "difficulty": "Easy",
   "language": "SQL",
   "capture_reason": "accepted-detected",
   "capture_method": "monaco-model",

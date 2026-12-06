@@ -1,7 +1,7 @@
 # Weather Observation Station 1
 
 - Platform: HackerRank
-- Difficulty: Unknown
+- Difficulty: Easy
 - Language: MySQL
 - URL: https://www.hackerrank.com/challenges/weather-observation-station-1/problem?isFullScreen=true
 

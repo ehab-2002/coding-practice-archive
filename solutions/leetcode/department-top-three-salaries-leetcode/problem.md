@@ -1,7 +1,7 @@
 # Department Top Three Salaries - LeetCode
 
 - Platform: LeetCode
-- Difficulty: Unknown
+- Difficulty: Hard
 - Language: Pandas
 - URL: https://leetcode.com/problems/department-top-three-salaries/
 

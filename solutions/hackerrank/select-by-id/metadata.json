@@ -2,7 +2,7 @@
   "platform": "HackerRank",
   "title": "Select By ID",
   "url": "https://www.hackerrank.com/challenges/select-by-id/problem?isFullScreen=true",
-  "difficulty": "Unknown",
+  "difficulty": "Easy",
   "language": "SQL",
   "capture_reason": "accepted-detected",
   "capture_method": "monaco-model",

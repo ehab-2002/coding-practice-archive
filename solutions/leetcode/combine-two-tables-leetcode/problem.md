@@ -1,7 +1,7 @@
 # Combine Two Tables - LeetCode
 
 - Platform: LeetCode
-- Difficulty: Unknown
+- Difficulty: Easy
 - Language: MS SQL Server
 - URL: https://leetcode.com/problems/combine-two-tables/submissions/2210726532/
 

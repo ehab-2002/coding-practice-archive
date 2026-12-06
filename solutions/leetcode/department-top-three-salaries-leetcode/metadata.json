@@ -2,7 +2,7 @@
   "platform": "LeetCode",
   "title": "Department Top Three Salaries - LeetCode",
   "url": "https://leetcode.com/problems/department-top-three-salaries/",
-  "difficulty": "Unknown",
+  "difficulty": "Hard",
   "language": "Pandas",
   "capture_reason": "accepted-detected",
   "captured_at": "2026-12-06T11:25:53.899Z",

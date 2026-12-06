@@ -2,7 +2,7 @@
   "platform": "HackerRank",
   "title": "Weather Observation Station 1",
   "url": "https://www.hackerrank.com/challenges/weather-observation-station-1/problem?isFullScreen=true",
-  "difficulty": "Unknown",
+  "difficulty": "Easy",
   "language": "MySQL",
   "capture_reason": "accepted-detected",
   "capture_method": "monaco-model",

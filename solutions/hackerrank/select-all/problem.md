@@ -1,7 +1,7 @@
 # Select All
 
 - Platform: HackerRank
-- Difficulty: Unknown
+- Difficulty: Easy
 - Language: SQL
 - URL: https://www.hackerrank.com/challenges/select-all-sql/problem?isFullScreen=true
 

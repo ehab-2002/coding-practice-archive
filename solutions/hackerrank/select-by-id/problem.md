@@ -1,7 +1,7 @@
 # Select By ID
 
 - Platform: HackerRank
-- Difficulty: Unknown
+- Difficulty: Easy
 - Language: SQL
 - URL: https://www.hackerrank.com/challenges/select-by-id/problem?isFullScreen=true
 
