@@ -1,0 +1,20 @@
+{
+  "platform": "DataDriven",
+  "title": "Service Component Classification | SQL Practice",
+  "url": "https://datadriven.io/problems/service_component_classification",
+  "difficulty": "Unknown",
+  "language": "Unknown",
+  "capture_reason": "accepted-detected",
+  "capture_method": "textarea-value",
+  "captured_at": "2026-12-07T09:58:16.294Z",
+  "solution_file": "solution.txt",
+  "sha256": "fb271f595be7a444de7040eaac3ceb91c49604272819c158bff5f0cc89c1a5d2",
+  "versions": [
+    {
+      "solution_file": "solution.txt",
+      "sha256": "fb271f595be7a444de7040eaac3ceb91c49604272819c158bff5f0cc89c1a5d2",
+      "captured_at": "2026-12-07T09:58:16.294Z",
+      "capture_method": "textarea-value"
+    }
+  ]
+}
