@@ -1,0 +1,20 @@
+{
+  "platform": "StrataScratch",
+  "title": "Find all posts which were reacted to with a heart",
+  "url": "https://platform.stratascratch.com/coding/10087-find-all-posts-which-were-reacted-to-with-a-heart?code_type=5",
+  "difficulty": "Easy",
+  "language": "SQL",
+  "capture_reason": "manual",
+  "capture_method": "ace-api",
+  "captured_at": "2026-12-07T10:37:46.472Z",
+  "solution_file": "solution.sql",
+  "sha256": "a7a3e90046fb50f3145b4c7320d3e29c8d707d10ea6bfa36d6ab098ad1c13b9e",
+  "versions": [
+    {
+      "solution_file": "solution.sql",
+      "sha256": "a7a3e90046fb50f3145b4c7320d3e29c8d707d10ea6bfa36d6ab098ad1c13b9e",
+      "captured_at": "2026-12-07T10:37:46.472Z",
+      "capture_method": "ace-api"
+    }
+  ]
+}
