@@ -1,0 +1,28 @@
+{
+  "platform": "HackerRank",
+  "title": "Select All",
+  "url": "https://www.hackerrank.com/challenges/select-all-sql/problem?isFullScreen=true",
+  "difficulty": "Easy",
+  "problem_id": "select-all-sql",
+  "schema_version": 3,
+  "category": "sql",
+  "language": "SQL",
+  "solution_file": "solution.sql",
+  "sha256": "b9c558093b331396cbda653da2f07071e297e3d3ecc600d5edade355ed90fced",
+  "versions": [
+    {
+      "solution_file": "solution.sql",
+      "sha256": "b9c558093b331396cbda653da2f07071e297e3d3ecc600d5edade355ed90fced",
+      "captured_at": "2026-12-06T16:49:26.713Z",
+      "submission_id": "488251854",
+      "problem_id": "select-all-sql",
+      "capture_method": "monaco-model",
+      "language": "SQL",
+      "capture_reason": "accepted-detected"
+    }
+  ],
+  "capture_reason": "accepted-detected",
+  "capture_method": "monaco-model",
+  "captured_at": "2026-12-06T16:49:26.713Z",
+  "submission_id": "488251854"
+}

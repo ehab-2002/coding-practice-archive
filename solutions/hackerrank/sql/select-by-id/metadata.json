@@ -1,0 +1,28 @@
+{
+  "platform": "HackerRank",
+  "title": "Select By ID",
+  "url": "https://www.hackerrank.com/challenges/select-by-id/problem?isFullScreen=true",
+  "difficulty": "Easy",
+  "problem_id": "select-by-id",
+  "schema_version": 3,
+  "category": "sql",
+  "language": "SQL",
+  "solution_file": "solution.sql",
+  "sha256": "46a8e6265bc1b5183dd90dbcb88be2d0f314e62088e30f0255c8057736e18bef",
+  "versions": [
+    {
+      "solution_file": "solution.sql",
+      "sha256": "46a8e6265bc1b5183dd90dbcb88be2d0f314e62088e30f0255c8057736e18bef",
+      "captured_at": "2026-12-06T16:54:54.742Z",
+      "submission_id": "488252068",
+      "problem_id": "select-by-id",
+      "capture_method": "monaco-model",
+      "language": "SQL",
+      "capture_reason": "accepted-detected"
+    }
+  ],
+  "capture_reason": "accepted-detected",
+  "capture_method": "monaco-model",
+  "captured_at": "2026-12-06T16:54:54.742Z",
+  "submission_id": "488252068"
+}

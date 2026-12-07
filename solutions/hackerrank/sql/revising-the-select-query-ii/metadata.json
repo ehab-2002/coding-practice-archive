@@ -1,0 +1,22 @@
+{
+  "platform": "HackerRank",
+  "title": "Revising the Select Query II",
+  "url": "https://www.hackerrank.com/challenges/revising-the-select-query-2/problem?isFullScreen=true",
+  "difficulty": "Easy",
+  "schema_version": 3,
+  "category": "sql",
+  "language": "MS SQL Server",
+  "solution_file": "solution.sql",
+  "sha256": "c1496f7e76fec718134f3efb96a4790f962c480af0e512efe611d5f1cddf976f",
+  "versions": [
+    {
+      "solution_file": "solution.sql",
+      "language": "MS SQL Server",
+      "sha256": "c1496f7e76fec718134f3efb96a4790f962c480af0e512efe611d5f1cddf976f",
+      "captured_at": "2026-12-06T11:47:03.482Z",
+      "capture_reason": "manual"
+    }
+  ],
+  "capture_reason": "manual",
+  "captured_at": "2026-12-06T11:47:03.482Z"
+}

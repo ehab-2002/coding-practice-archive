@@ -1,0 +1,26 @@
+{
+  "platform": "HackerRank",
+  "title": "Japanese Cities' Names",
+  "url": "https://www.hackerrank.com/challenges/japanese-cities-name/problem?isFullScreen=true",
+  "difficulty": "Easy",
+  "problem_id": "japanese-cities-name",
+  "schema_version": 3,
+  "category": "sql",
+  "language": "SQL",
+  "solution_file": "solution.sql",
+  "sha256": "47466febab01a30fde1f94942ccb10c4d27b8c6820b76080f5f1472e5382122e",
+  "versions": [
+    {
+      "solution_file": "solution.sql",
+      "sha256": "47466febab01a30fde1f94942ccb10c4d27b8c6820b76080f5f1472e5382122e",
+      "captured_at": "2026-12-06T20:49:43.799Z",
+      "problem_id": "japanese-cities-name",
+      "capture_method": "monaco-model",
+      "language": "SQL",
+      "capture_reason": "manual"
+    }
+  ],
+  "capture_reason": "manual",
+  "capture_method": "monaco-model",
+  "captured_at": "2026-12-06T20:49:43.799Z"
+}

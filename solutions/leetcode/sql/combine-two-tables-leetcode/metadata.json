@@ -1,0 +1,29 @@
+{
+  "platform": "LeetCode",
+  "title": "Combine Two Tables - LeetCode",
+  "url": "https://leetcode.com/problems/combine-two-tables/submissions/2210726532/",
+  "difficulty": "Easy",
+  "schema_version": 3,
+  "category": "sql",
+  "language": "MS SQL Server",
+  "solution_file": "solution_20261206.sql",
+  "sha256": "bf6c0b298d76437aa4b30472073b8d9abcf7a78cdae25169d6dc0564da87d6f7",
+  "versions": [
+    {
+      "solution_file": "solution_20261206.sql",
+      "language": "MS SQL Server",
+      "sha256": "bf6c0b298d76437aa4b30472073b8d9abcf7a78cdae25169d6dc0564da87d6f7",
+      "captured_at": "2026-12-06T11:26:20.217Z",
+      "capture_reason": "accepted-detected"
+    },
+    {
+      "solution_file": "solution.sql",
+      "language": "MS SQL Server",
+      "sha256": "bf6c0b298d76437aa4b30472073b8d9abcf7a78cdae25169d6dc0564da87d6f7",
+      "captured_at": "2026-12-06T11:26:20.217Z",
+      "capture_reason": "accepted-detected"
+    }
+  ],
+  "capture_reason": "accepted-detected",
+  "captured_at": "2026-12-06T11:26:20.217Z"
+}
