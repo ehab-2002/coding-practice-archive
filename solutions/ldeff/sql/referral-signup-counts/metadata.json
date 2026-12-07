@@ -1,0 +1,23 @@
+{
+  "schema_version": 3,
+  "platform": "LDeff",
+  "title": "Referral Signup Counts",
+  "url": "https://ldeff.io/practice/sql/signups_referral_counts",
+  "difficulty": "Easy",
+  "category": "sql",
+  "language": "PostgreSQL",
+  "capture_reason": "accepted-detected",
+  "capture_method": "codemirror6-verified-dom",
+  "captured_at": "2026-12-07T13:22:53.940Z",
+  "solution_file": "solution.sql",
+  "sha256": "c4f8e3870c73a2fdbfb063867af8ba326f6507c05b5e03c2214cfbf4a8382dac",
+  "versions": [
+    {
+      "solution_file": "solution.sql",
+      "language": "PostgreSQL",
+      "sha256": "c4f8e3870c73a2fdbfb063867af8ba326f6507c05b5e03c2214cfbf4a8382dac",
+      "captured_at": "2026-12-07T13:22:53.940Z",
+      "capture_method": "codemirror6-verified-dom"
+    }
+  ]
+}
