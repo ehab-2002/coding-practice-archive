@@ -2,8 +2,11 @@
 
 - Platform: QueryCrack
 - Difficulty: Hard
-- Language: MySQL
 - URL: https://querycrack.com/challenges/find_the_title
+
+## Solutions
+
+- [SQL](sql/)
 
 ## Notes
 

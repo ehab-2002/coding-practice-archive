@@ -3,22 +3,30 @@
   "title": "Select By ID",
   "url": "https://www.hackerrank.com/challenges/select-by-id/problem?isFullScreen=true",
   "difficulty": "Easy",
-  "language": "SQL",
-  "capture_reason": "accepted-detected",
-  "capture_method": "monaco-model",
-  "captured_at": "2026-12-06T16:54:54.742Z",
-  "solution_file": "solution.sql",
-  "sha256": "46a8e6265bc1b5183dd90dbcb88be2d0f314e62088e30f0255c8057736e18bef",
-  "versions": [
-    {
-      "solution_file": "solution.sql",
+  "problem_id": "select-by-id",
+  "schema_version": 2,
+  "solutions": {
+    "sql": {
+      "language": "SQL",
+      "versions": [
+        {
+          "solution_file": "sql/solution.sql",
+          "sha256": "46a8e6265bc1b5183dd90dbcb88be2d0f314e62088e30f0255c8057736e18bef",
+          "captured_at": "2026-12-06T16:54:54.742Z",
+          "submission_id": "488252068",
+          "problem_id": "select-by-id",
+          "capture_method": "monaco-model",
+          "language": "SQL",
+          "capture_reason": "accepted-detected"
+        }
+      ],
+      "solution_file": "sql/solution.sql",
       "sha256": "46a8e6265bc1b5183dd90dbcb88be2d0f314e62088e30f0255c8057736e18bef",
       "captured_at": "2026-12-06T16:54:54.742Z",
+      "capture_method": "monaco-model",
+      "capture_reason": "accepted-detected",
       "submission_id": "488252068",
-      "problem_id": "select-by-id",
-      "capture_method": "monaco-model"
+      "problem_id": "select-by-id"
     }
-  ],
-  "submission_id": "488252068",
-  "problem_id": "select-by-id"
+  }
 }

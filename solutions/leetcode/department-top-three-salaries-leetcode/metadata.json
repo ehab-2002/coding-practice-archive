@@ -3,8 +3,30 @@
   "title": "Department Top Three Salaries - LeetCode",
   "url": "https://leetcode.com/problems/department-top-three-salaries/",
   "difficulty": "Hard",
-  "language": "Pandas",
-  "capture_reason": "accepted-detected",
-  "captured_at": "2026-12-06T11:25:53.899Z",
-  "solution_file": "solution_20261206.py"
+  "schema_version": 2,
+  "solutions": {
+    "python-pandas": {
+      "language": "Pandas",
+      "versions": [
+        {
+          "solution_file": "python-pandas/solution_20261206.py",
+          "language": "Pandas",
+          "sha256": "9c21b7ed68a3de3e54ba2b7078b82b58eeba87d9b98770c495af144a35783616",
+          "captured_at": "2026-12-06T11:25:53.899Z",
+          "capture_reason": "accepted-detected"
+        },
+        {
+          "solution_file": "python-pandas/solution.py",
+          "language": "Pandas",
+          "sha256": "9c21b7ed68a3de3e54ba2b7078b82b58eeba87d9b98770c495af144a35783616",
+          "captured_at": "2026-12-06T11:25:53.899Z",
+          "capture_reason": "accepted-detected"
+        }
+      ],
+      "solution_file": "python-pandas/solution_20261206.py",
+      "sha256": "9c21b7ed68a3de3e54ba2b7078b82b58eeba87d9b98770c495af144a35783616",
+      "captured_at": "2026-12-06T11:25:53.899Z",
+      "capture_reason": "accepted-detected"
+    }
+  }
 }

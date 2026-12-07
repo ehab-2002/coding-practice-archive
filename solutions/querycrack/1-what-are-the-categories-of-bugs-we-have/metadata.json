@@ -3,20 +3,28 @@
   "title": "1. What are the categories of bugs we have?",
   "url": "https://querycrack.com/challenges/bug_categories",
   "difficulty": "Hard",
-  "language": "MySQL",
-  "capture_reason": "accepted-detected",
-  "capture_method": "textarea-value",
-  "captured_at": "2026-12-06T18:45:43.515Z",
-  "solution_file": "solution.sql",
-  "sha256": "bcd5a47ffa16eb6c4d88d4bd412979803ceca5b9226eb1b6d6fface06dca8dc6",
-  "versions": [
-    {
-      "solution_file": "solution.sql",
+  "problem_id": "bug_categories",
+  "schema_version": 2,
+  "solutions": {
+    "sql": {
+      "language": "MySQL",
+      "versions": [
+        {
+          "solution_file": "sql/solution.sql",
+          "sha256": "bcd5a47ffa16eb6c4d88d4bd412979803ceca5b9226eb1b6d6fface06dca8dc6",
+          "captured_at": "2026-12-06T18:45:43.515Z",
+          "problem_id": "bug_categories",
+          "capture_method": "textarea-value",
+          "language": "MySQL",
+          "capture_reason": "accepted-detected"
+        }
+      ],
+      "solution_file": "sql/solution.sql",
       "sha256": "bcd5a47ffa16eb6c4d88d4bd412979803ceca5b9226eb1b6d6fface06dca8dc6",
       "captured_at": "2026-12-06T18:45:43.515Z",
-      "problem_id": "bug_categories",
-      "capture_method": "textarea-value"
+      "capture_method": "textarea-value",
+      "capture_reason": "accepted-detected",
+      "problem_id": "bug_categories"
     }
-  ],
-  "problem_id": "bug_categories"
+  }
 }

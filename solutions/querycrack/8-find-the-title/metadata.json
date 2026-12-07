@@ -3,20 +3,28 @@
   "title": "8. Find the title",
   "url": "https://querycrack.com/challenges/find_the_title",
   "difficulty": "Hard",
-  "language": "MySQL",
-  "capture_reason": "accepted-detected",
-  "capture_method": "textarea-value",
-  "captured_at": "2026-12-06T18:47:16.330Z",
-  "solution_file": "solution.sql",
-  "sha256": "f6896ec9e44db0d6defa8d3737e5e1a32cced36edcdcc98d481d2a6918701362",
-  "versions": [
-    {
-      "solution_file": "solution.sql",
+  "problem_id": "find_the_title",
+  "schema_version": 2,
+  "solutions": {
+    "sql": {
+      "language": "MySQL",
+      "versions": [
+        {
+          "solution_file": "sql/solution.sql",
+          "sha256": "f6896ec9e44db0d6defa8d3737e5e1a32cced36edcdcc98d481d2a6918701362",
+          "captured_at": "2026-12-06T18:47:16.330Z",
+          "problem_id": "find_the_title",
+          "capture_method": "textarea-value",
+          "language": "MySQL",
+          "capture_reason": "accepted-detected"
+        }
+      ],
+      "solution_file": "sql/solution.sql",
       "sha256": "f6896ec9e44db0d6defa8d3737e5e1a32cced36edcdcc98d481d2a6918701362",
       "captured_at": "2026-12-06T18:47:16.330Z",
-      "problem_id": "find_the_title",
-      "capture_method": "textarea-value"
+      "capture_method": "textarea-value",
+      "capture_reason": "accepted-detected",
+      "problem_id": "find_the_title"
     }
-  ],
-  "problem_id": "find_the_title"
+  }
 }

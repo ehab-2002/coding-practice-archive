@@ -2,8 +2,11 @@
 
 - Platform: LeetCode
 - Difficulty: Easy
-- Language: MS SQL Server
 - URL: https://leetcode.com/problems/combine-two-tables/submissions/2210726532/
+
+## Solutions
+
+- [SQL](sql/)
 
 ## Notes
 

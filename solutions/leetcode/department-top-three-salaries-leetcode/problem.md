@@ -2,8 +2,11 @@
 
 - Platform: LeetCode
 - Difficulty: Hard
-- Language: Pandas
 - URL: https://leetcode.com/problems/department-top-three-salaries/
+
+## Solutions
+
+- [Python (Pandas)](python-pandas/)
 
 ## Notes
 

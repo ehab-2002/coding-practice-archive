@@ -2,8 +2,11 @@
 
 - Platform: HackerRank
 - Difficulty: Easy
-- Language: SQL
 - URL: https://www.hackerrank.com/challenges/select-by-id/problem?isFullScreen=true
+
+## Solutions
+
+- [SQL](sql/)
 
 ## Notes
 

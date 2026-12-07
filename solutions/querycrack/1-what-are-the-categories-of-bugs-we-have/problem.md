@@ -2,8 +2,11 @@
 
 - Platform: QueryCrack
 - Difficulty: Hard
-- Language: MySQL
 - URL: https://querycrack.com/challenges/bug_categories
+
+## Solutions
+
+- [SQL](sql/)
 
 ## Notes
 
