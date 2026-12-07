@@ -2,6 +2,7 @@
 
 - Platform: StrataScratch
 - Difficulty: Easy
+- Category: SQL
 - Language: SQL
 - URL: https://platform.stratascratch.com/coding/10087-find-all-posts-which-were-reacted-to-with-a-heart?code_type=5
 
