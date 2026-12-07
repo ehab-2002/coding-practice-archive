@@ -7,11 +7,11 @@
   "schema_version": 3,
   "category": "sql",
   "language": "SQL",
-  "solution_file": "solution_migrated_2.sql",
+  "solution_file": "solution.sql",
   "sha256": "a7a3e90046fb50f3145b4c7320d3e29c8d707d10ea6bfa36d6ab098ad1c13b9e",
   "versions": [
     {
-      "solution_file": "solution_migrated_2.sql",
+      "solution_file": "solution.sql",
       "sha256": "a7a3e90046fb50f3145b4c7320d3e29c8d707d10ea6bfa36d6ab098ad1c13b9e",
       "captured_at": "2026-12-07T10:54:05.4771413Z",
       "problem_id": "10087",
