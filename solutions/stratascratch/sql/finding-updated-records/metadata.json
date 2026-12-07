@@ -1,0 +1,23 @@
+{
+  "schema_version": 3,
+  "platform": "StrataScratch",
+  "title": "Finding Updated Records",
+  "url": "https://platform.stratascratch.com/coding/10299-finding-updated-records?code_type=5",
+  "difficulty": "Easy",
+  "category": "sql",
+  "language": "SQL",
+  "capture_reason": "manual",
+  "capture_method": "ace-api",
+  "captured_at": "2026-12-07T11:25:36.489Z",
+  "solution_file": "solution.sql",
+  "sha256": "c14bc557d2f76acb7a00bba605d575a4413bd2a71f4060c1f93dfb9bc760c084",
+  "versions": [
+    {
+      "solution_file": "solution.sql",
+      "language": "SQL",
+      "sha256": "c14bc557d2f76acb7a00bba605d575a4413bd2a71f4060c1f93dfb9bc760c084",
+      "captured_at": "2026-12-07T11:25:36.489Z",
+      "capture_method": "ace-api"
+    }
+  ]
+}
